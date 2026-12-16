@@ -1,0 +1,3294 @@
+{
+  "dataset_mode": "synthetic_demo",
+  "data_dir": "data/synthetic_tusimple",
+  "epochs": 6,
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "paper_reference": {
+    "baseline": {
+      "lane_iou": 64.47,
+      "lane_f1": 78.39,
+      "drivable_miou": 85.19,
+      "flicker": 1.08
+    },
+    "lumidrive": {
+      "lane_iou": 65.89,
+      "lane_f1": 79.44,
+      "drivable_miou": 85.75,
+      "flicker": 0.68
+    }
+  },
+  "experiments": {
+    "baseline_vs_lumidrive": {
+      "baseline": {
+        "param_count": 1698388,
+        "window_size": 1,
+        "overall": {
+          "lane_iou": {
+            "mean": 1.1563,
+            "std": 2.0027,
+            "values": [
+              0.0,
+              3.4688,
+              0.0
+            ]
+          },
+          "lane_f1": {
+            "mean": 2.235,
+            "std": 3.8711,
+            "values": [
+              0.0,
+              6.7049,
+              0.0
+            ]
+          },
+          "drivable_miou": {
+            "mean": 45.1284,
+            "std": 0.3577,
+            "values": [
+              45.3682,
+              44.7173,
+              45.2998
+            ]
+          },
+          "flicker": {
+            "mean": 0.0017,
+            "std": 0.0025,
+            "values": [
+              0.0046,
+              0.0004,
+              0.0002
+            ]
+          }
+        },
+        "per_weather": {
+          "clear": {
+            "lane_iou": {
+              "mean": 1.1563,
+              "std": 2.0027
+            },
+            "lane_f1": {
+              "mean": 2.235,
+              "std": 3.8711
+            },
+            "drivable_miou": {
+              "mean": 45.116,
+              "std": 0.2611
+            },
+            "flicker": {
+              "mean": 0.0005,
+              "std": 0.0006
+            }
+          },
+          "rain": {
+            "lane_iou": {
+              "mean": 1.1563,
+              "std": 2.0027
+            },
+            "lane_f1": {
+              "mean": 2.235,
+              "std": 3.8711
+            },
+            "drivable_miou": {
+              "mean": 45.093,
+              "std": 0.2616
+            },
+            "flicker": {
+              "mean": 0.0017,
+              "std": 0.0023
+            }
+          },
+          "fog": {
+            "lane_iou": {
+              "mean": 1.1563,
+              "std": 2.0027
+            },
+            "lane_f1": {
+              "mean": 2.235,
+              "std": 3.8711
+            },
+            "drivable_miou": {
+              "mean": 45.1097,
+              "std": 0.4615
+            },
+            "flicker": {
+              "mean": 0.0003,
+              "std": 0.0004
+            }
+          },
+          "night": {
+            "lane_iou": {
+              "mean": 1.1563,
+              "std": 2.0027
+            },
+            "lane_f1": {
+              "mean": 2.235,
+              "std": 3.8711
+            },
+            "drivable_miou": {
+              "mean": 45.2309,
+              "std": 0.6187
+            },
+            "flicker": {
+              "mean": 0.0003,
+              "std": 0.0004
+            }
+          },
+          "transition": {
+            "lane_iou": {
+              "mean": 1.1563,
+              "std": 2.0027
+            },
+            "lane_f1": {
+              "mean": 2.235,
+              "std": 3.8711
+            },
+            "drivable_miou": {
+              "mean": 45.0925,
+              "std": 0.2562
+            },
+            "flicker": {
+              "mean": 0.0059,
+              "std": 0.0089
+            }
+          }
+        },
+        "performance": {
+          "latency_ms_mean": 53.265,
+          "latency_ms_std": 0.0,
+          "peak_memory_mb": 0.0
+        },
+        "per_seed": [
+          {
+            "name": "baseline",
+            "param_count": 1698388,
+            "window_size": 1,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.3682,
+              "flicker": 0.0046
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.231,
+                "flicker": 0.0012
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.1803,
+                "flicker": 0.0044
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.4458,
+                "flicker": 0.0008
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.8123,
+                "flicker": 0.0007
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.1715,
+                "flicker": 0.0161
+              }
+            },
+            "performance": {
+              "latency_ms_mean": 53.265,
+              "latency_ms_std": 2.997,
+              "peak_memory_mb": 0.0
+            },
+            "seed": 0
+          },
+          {
+            "name": "baseline",
+            "param_count": 1698388,
+            "window_size": 1,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 3.4688,
+              "lane_f1": 6.7049,
+              "drivable_miou": 44.7173,
+              "flicker": 0.0004
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 3.4688,
+                "lane_f1": 6.7049,
+                "drivable_miou": 44.8171,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 3.4688,
+                "lane_f1": 6.7049,
+                "drivable_miou": 44.7989,
+                "flicker": 0.0005
+              },
+              "fog": {
+                "lane_iou": 3.4688,
+                "lane_f1": 6.7049,
+                "drivable_miou": 44.5836,
+                "flicker": 0.0001
+              },
+              "night": {
+                "lane_iou": 3.4688,
+                "lane_f1": 6.7049,
+                "drivable_miou": 44.5807,
+                "flicker": 0.0001
+              },
+              "transition": {
+                "lane_iou": 3.4688,
+                "lane_f1": 6.7049,
+                "drivable_miou": 44.8061,
+                "flicker": 0.0011
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 1
+          },
+          {
+            "name": "baseline",
+            "param_count": 1698388,
+            "window_size": 1,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.2998,
+              "flicker": 0.0002
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0003
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0004
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 2
+          }
+        ]
+      },
+      "lumidrive": {
+        "param_count": 2585813,
+        "window_size": 4,
+        "overall": {
+          "lane_iou": {
+            "mean": 18.2581,
+            "std": 4.264,
+            "values": [
+              22.5898,
+              18.1193,
+              14.0651
+            ]
+          },
+          "lane_f1": {
+            "mean": 30.4601,
+            "std": 6.155,
+            "values": [
+              36.6804,
+              30.3275,
+              24.3725
+            ]
+          },
+          "drivable_miou": {
+            "mean": 75.6148,
+            "std": 8.27,
+            "values": [
+              84.8887,
+              72.9501,
+              69.0056
+            ]
+          },
+          "flicker": {
+            "mean": 1.3621,
+            "std": 0.4133,
+            "values": [
+              1.839,
+              1.1371,
+              1.1101
+            ]
+          }
+        },
+        "per_weather": {
+          "clear": {
+            "lane_iou": {
+              "mean": 24.0524,
+              "std": 4.4685
+            },
+            "lane_f1": {
+              "mean": 38.6355,
+              "std": 5.9278
+            },
+            "drivable_miou": {
+              "mean": 85.5114,
+              "std": 0.3361
+            },
+            "flicker": {
+              "mean": 0.9072,
+              "std": 0.1451
+            }
+          },
+          "rain": {
+            "lane_iou": {
+              "mean": 19.8368,
+              "std": 4.1827
+            },
+            "lane_f1": {
+              "mean": 32.9727,
+              "std": 5.7423
+            },
+            "drivable_miou": {
+              "mean": 75.013,
+              "std": 10.8647
+            },
+            "flicker": {
+              "mean": 2.0202,
+              "std": 0.7359
+            }
+          },
+          "fog": {
+            "lane_iou": {
+              "mean": 15.8101,
+              "std": 1.8218
+            },
+            "lane_f1": {
+              "mean": 27.275,
+              "std": 2.7237
+            },
+            "drivable_miou": {
+              "mean": 72.934,
+              "std": 11.3279
+            },
+            "flicker": {
+              "mean": 0.8889,
+              "std": 0.2934
+            }
+          },
+          "night": {
+            "lane_iou": {
+              "mean": 11.7636,
+              "std": 7.6827
+            },
+            "lane_f1": {
+              "mean": 20.5014,
+              "std": 11.9947
+            },
+            "drivable_miou": {
+              "mean": 60.2559,
+              "std": 22.6014
+            },
+            "flicker": {
+              "mean": 0.4838,
+              "std": 0.3803
+            }
+          },
+          "transition": {
+            "lane_iou": {
+              "mean": 19.8274,
+              "std": 4.7952
+            },
+            "lane_f1": {
+              "mean": 32.9161,
+              "std": 6.6452
+            },
+            "drivable_miou": {
+              "mean": 84.3598,
+              "std": 2.0643
+            },
+            "flicker": {
+              "mean": 2.5101,
+              "std": 0.5474
+            }
+          }
+        },
+        "performance": {
+          "latency_ms_mean": 96.48,
+          "latency_ms_std": 0.0,
+          "peak_memory_mb": 0.0
+        },
+        "per_seed": [
+          {
+            "name": "lumidrive",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 22.5898,
+              "lane_f1": 36.6804,
+              "drivable_miou": 84.8887,
+              "flicker": 1.839
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 27.1662,
+                "lane_f1": 42.7254,
+                "drivable_miou": 85.7832,
+                "flicker": 1.0728
+              },
+              "rain": {
+                "lane_iou": 24.5378,
+                "lane_f1": 39.4061,
+                "drivable_miou": 83.8937,
+                "flicker": 2.8662
+              },
+              "fog": {
+                "lane_iou": 15.9883,
+                "lane_f1": 27.5689,
+                "drivable_miou": 85.3855,
+                "flicker": 1.2267
+              },
+              "night": {
+                "lane_iou": 20.3787,
+                "lane_f1": 33.8577,
+                "drivable_miou": 84.6898,
+                "flicker": 0.923
+              },
+              "transition": {
+                "lane_iou": 24.8781,
+                "lane_f1": 39.8439,
+                "drivable_miou": 84.6915,
+                "flicker": 3.1064
+              }
+            },
+            "performance": {
+              "latency_ms_mean": 96.48,
+              "latency_ms_std": 4.118,
+              "peak_memory_mb": 0.0
+            },
+            "seed": 0
+          },
+          {
+            "name": "lumidrive",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 18.1193,
+              "lane_f1": 30.3275,
+              "drivable_miou": 72.9501,
+              "flicker": 1.1371
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 26.0587,
+                "lane_f1": 41.3437,
+                "drivable_miou": 85.1356,
+                "flicker": 0.8026
+              },
+              "rain": {
+                "lane_iou": 18.4456,
+                "lane_f1": 31.1462,
+                "drivable_miou": 78.2468,
+                "flicker": 1.5287
+              },
+              "fog": {
+                "lane_iou": 17.5363,
+                "lane_f1": 29.8398,
+                "drivable_miou": 63.2382,
+                "flicker": 0.6981
+              },
+              "night": {
+                "lane_iou": 9.2886,
+                "lane_f1": 16.9983,
+                "drivable_miou": 55.98,
+                "flicker": 0.2623
+              },
+              "transition": {
+                "lane_iou": 19.2673,
+                "lane_f1": 32.3095,
+                "drivable_miou": 82.1497,
+                "flicker": 2.3936
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 1
+          },
+          {
+            "name": "lumidrive",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 14.0651,
+              "lane_f1": 24.3725,
+              "drivable_miou": 69.0056,
+              "flicker": 1.1101
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 18.9324,
+                "lane_f1": 31.8373,
+                "drivable_miou": 85.6154,
+                "flicker": 0.8461
+              },
+              "rain": {
+                "lane_iou": 16.5269,
+                "lane_f1": 28.3658,
+                "drivable_miou": 62.8985,
+                "flicker": 1.6657
+              },
+              "fog": {
+                "lane_iou": 13.9057,
+                "lane_f1": 24.4162,
+                "drivable_miou": 70.1782,
+                "flicker": 0.7419
+              },
+              "night": {
+                "lane_iou": 5.6235,
+                "lane_f1": 10.6483,
+                "drivable_miou": 40.0979,
+                "flicker": 0.2662
+              },
+              "transition": {
+                "lane_iou": 15.3369,
+                "lane_f1": 26.595,
+                "drivable_miou": 86.2381,
+                "flicker": 2.0304
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 2
+          }
+        ]
+      },
+      "welch_t_test": {
+        "lane_iou": {
+          "t_stat": -6.2877,
+          "p_value": 0.00953
+        },
+        "lane_f1": {
+          "t_stat": -6.7235,
+          "p_value": 0.004616
+        },
+        "drivable_miou": {
+          "t_stat": -6.379,
+          "p_value": 0.023486
+        },
+        "flicker": {
+          "t_stat": -5.7014,
+          "p_value": 0.029409
+        }
+      }
+    },
+    "window_size_study": [
+      {
+        "param_count": 1698388,
+        "window_size": 1,
+        "overall": {
+          "lane_iou": {
+            "mean": 1.1563,
+            "std": 2.0027,
+            "values": [
+              0.0,
+              3.4688,
+              0.0
+            ]
+          },
+          "lane_f1": {
+            "mean": 2.235,
+            "std": 3.8711,
+            "values": [
+              0.0,
+              6.7049,
+              0.0
+            ]
+          },
+          "drivable_miou": {
+            "mean": 45.1284,
+            "std": 0.3577,
+            "values": [
+              45.3682,
+              44.7173,
+              45.2998
+            ]
+          },
+          "flicker": {
+            "mean": 0.0017,
+            "std": 0.0025,
+            "values": [
+              0.0046,
+              0.0004,
+              0.0002
+            ]
+          }
+        },
+        "per_weather": {
+          "clear": {
+            "lane_iou": {
+              "mean": 1.1563,
+              "std": 2.0027
+            },
+            "lane_f1": {
+              "mean": 2.235,
+              "std": 3.8711
+            },
+            "drivable_miou": {
+              "mean": 45.116,
+              "std": 0.2611
+            },
+            "flicker": {
+              "mean": 0.0005,
+              "std": 0.0006
+            }
+          },
+          "rain": {
+            "lane_iou": {
+              "mean": 1.1563,
+              "std": 2.0027
+            },
+            "lane_f1": {
+              "mean": 2.235,
+              "std": 3.8711
+            },
+            "drivable_miou": {
+              "mean": 45.093,
+              "std": 0.2616
+            },
+            "flicker": {
+              "mean": 0.0017,
+              "std": 0.0023
+            }
+          },
+          "fog": {
+            "lane_iou": {
+              "mean": 1.1563,
+              "std": 2.0027
+            },
+            "lane_f1": {
+              "mean": 2.235,
+              "std": 3.8711
+            },
+            "drivable_miou": {
+              "mean": 45.1097,
+              "std": 0.4615
+            },
+            "flicker": {
+              "mean": 0.0003,
+              "std": 0.0004
+            }
+          },
+          "night": {
+            "lane_iou": {
+              "mean": 1.1563,
+              "std": 2.0027
+            },
+            "lane_f1": {
+              "mean": 2.235,
+              "std": 3.8711
+            },
+            "drivable_miou": {
+              "mean": 45.2309,
+              "std": 0.6187
+            },
+            "flicker": {
+              "mean": 0.0003,
+              "std": 0.0004
+            }
+          },
+          "transition": {
+            "lane_iou": {
+              "mean": 1.1563,
+              "std": 2.0027
+            },
+            "lane_f1": {
+              "mean": 2.235,
+              "std": 3.8711
+            },
+            "drivable_miou": {
+              "mean": 45.0925,
+              "std": 0.2562
+            },
+            "flicker": {
+              "mean": 0.0059,
+              "std": 0.0089
+            }
+          }
+        },
+        "performance": {
+          "latency_ms_mean": 53.265,
+          "latency_ms_std": 0.0,
+          "peak_memory_mb": 0.0
+        },
+        "per_seed": [
+          {
+            "name": "baseline",
+            "param_count": 1698388,
+            "window_size": 1,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.3682,
+              "flicker": 0.0046
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.231,
+                "flicker": 0.0012
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.1803,
+                "flicker": 0.0044
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.4458,
+                "flicker": 0.0008
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.8123,
+                "flicker": 0.0007
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.1715,
+                "flicker": 0.0161
+              }
+            },
+            "performance": {
+              "latency_ms_mean": 53.265,
+              "latency_ms_std": 2.997,
+              "peak_memory_mb": 0.0
+            },
+            "seed": 0
+          },
+          {
+            "name": "baseline",
+            "param_count": 1698388,
+            "window_size": 1,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 3.4688,
+              "lane_f1": 6.7049,
+              "drivable_miou": 44.7173,
+              "flicker": 0.0004
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 3.4688,
+                "lane_f1": 6.7049,
+                "drivable_miou": 44.8171,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 3.4688,
+                "lane_f1": 6.7049,
+                "drivable_miou": 44.7989,
+                "flicker": 0.0005
+              },
+              "fog": {
+                "lane_iou": 3.4688,
+                "lane_f1": 6.7049,
+                "drivable_miou": 44.5836,
+                "flicker": 0.0001
+              },
+              "night": {
+                "lane_iou": 3.4688,
+                "lane_f1": 6.7049,
+                "drivable_miou": 44.5807,
+                "flicker": 0.0001
+              },
+              "transition": {
+                "lane_iou": 3.4688,
+                "lane_f1": 6.7049,
+                "drivable_miou": 44.8061,
+                "flicker": 0.0011
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 1
+          },
+          {
+            "name": "baseline",
+            "param_count": 1698388,
+            "window_size": 1,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.2998,
+              "flicker": 0.0002
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0003
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0004
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 2
+          }
+        ]
+      },
+      {
+        "param_count": 2585813,
+        "window_size": 2,
+        "overall": {
+          "lane_iou": {
+            "mean": 0.091,
+            "std": 0.1576,
+            "values": [
+              0.0,
+              0.0,
+              0.2729
+            ]
+          },
+          "lane_f1": {
+            "mean": 0.1815,
+            "std": 0.3143,
+            "values": [
+              0.0,
+              0.0,
+              0.5444
+            ]
+          },
+          "drivable_miou": {
+            "mean": 45.2959,
+            "std": 0.0068,
+            "values": [
+              45.2998,
+              45.2998,
+              45.288
+            ]
+          },
+          "flicker": {
+            "mean": 0.0016,
+            "std": 0.0016,
+            "values": [
+              0.0005,
+              0.0008,
+              0.0034
+            ]
+          }
+        },
+        "per_weather": {
+          "clear": {
+            "lane_iou": {
+              "mean": 0.0914,
+              "std": 0.1584
+            },
+            "lane_f1": {
+              "mean": 0.1824,
+              "std": 0.3159
+            },
+            "drivable_miou": {
+              "mean": 45.2957,
+              "std": 0.007
+            },
+            "flicker": {
+              "mean": 0.0003,
+              "std": 0.0003
+            }
+          },
+          "rain": {
+            "lane_iou": {
+              "mean": 0.0912,
+              "std": 0.158
+            },
+            "lane_f1": {
+              "mean": 0.1819,
+              "std": 0.3151
+            },
+            "drivable_miou": {
+              "mean": 45.2957,
+              "std": 0.007
+            },
+            "flicker": {
+              "mean": 0.0013,
+              "std": 0.0014
+            }
+          },
+          "fog": {
+            "lane_iou": {
+              "mean": 0.0915,
+              "std": 0.1585
+            },
+            "lane_f1": {
+              "mean": 0.1825,
+              "std": 0.3162
+            },
+            "drivable_miou": {
+              "mean": 45.296,
+              "std": 0.0065
+            },
+            "flicker": {
+              "mean": 0.0002,
+              "std": 0.0002
+            }
+          },
+          "night": {
+            "lane_iou": {
+              "mean": 0.0895,
+              "std": 0.1551
+            },
+            "lane_f1": {
+              "mean": 0.1786,
+              "std": 0.3093
+            },
+            "drivable_miou": {
+              "mean": 45.296,
+              "std": 0.0065
+            },
+            "flicker": {
+              "mean": 0.0002,
+              "std": 0.0002
+            }
+          },
+          "transition": {
+            "lane_iou": {
+              "mean": 0.0912,
+              "std": 0.158
+            },
+            "lane_f1": {
+              "mean": 0.1819,
+              "std": 0.3151
+            },
+            "drivable_miou": {
+              "mean": 45.2957,
+              "std": 0.007
+            },
+            "flicker": {
+              "mean": 0.0058,
+              "std": 0.006
+            }
+          }
+        },
+        "performance": {
+          "latency_ms_mean": 73.269,
+          "latency_ms_std": 0.0,
+          "peak_memory_mb": 0.0
+        },
+        "per_seed": [
+          {
+            "name": "window_t2",
+            "param_count": 2585813,
+            "window_size": 2,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.2998,
+              "flicker": 0.0005
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0004
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0016
+              }
+            },
+            "performance": {
+              "latency_ms_mean": 73.269,
+              "latency_ms_std": 3.338,
+              "peak_memory_mb": 0.0
+            },
+            "seed": 0
+          },
+          {
+            "name": "window_t2",
+            "param_count": 2585813,
+            "window_size": 2,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.2998,
+              "flicker": 0.0008
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0007
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.003
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 1
+          },
+          {
+            "name": "window_t2",
+            "param_count": 2585813,
+            "window_size": 2,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.2729,
+              "lane_f1": 0.5444,
+              "drivable_miou": 45.288,
+              "flicker": 0.0034
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.2743,
+                "lane_f1": 0.5471,
+                "drivable_miou": 45.2876,
+                "flicker": 0.0006
+              },
+              "rain": {
+                "lane_iou": 0.2736,
+                "lane_f1": 0.5457,
+                "drivable_miou": 45.2876,
+                "flicker": 0.0029
+              },
+              "fog": {
+                "lane_iou": 0.2745,
+                "lane_f1": 0.5476,
+                "drivable_miou": 45.2885,
+                "flicker": 0.0004
+              },
+              "night": {
+                "lane_iou": 0.2686,
+                "lane_f1": 0.5358,
+                "drivable_miou": 45.2885,
+                "flicker": 0.0005
+              },
+              "transition": {
+                "lane_iou": 0.2736,
+                "lane_f1": 0.5458,
+                "drivable_miou": 45.2876,
+                "flicker": 0.0127
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 2
+          }
+        ]
+      },
+      {
+        "param_count": 2585813,
+        "window_size": 3,
+        "overall": {
+          "lane_iou": {
+            "mean": 0.1124,
+            "std": 0.1947,
+            "values": [
+              0.0,
+              0.0,
+              0.3372
+            ]
+          },
+          "lane_f1": {
+            "mean": 0.2241,
+            "std": 0.3881,
+            "values": [
+              0.0,
+              0.0,
+              0.6722
+            ]
+          },
+          "drivable_miou": {
+            "mean": 45.288,
+            "std": 0.0204,
+            "values": [
+              45.2998,
+              45.2998,
+              45.2644
+            ]
+          },
+          "flicker": {
+            "mean": 0.0012,
+            "std": 0.0011,
+            "values": [
+              0.0004,
+              0.0007,
+              0.0024
+            ]
+          }
+        },
+        "per_weather": {
+          "clear": {
+            "lane_iou": {
+              "mean": 0.1125,
+              "std": 0.1949
+            },
+            "lane_f1": {
+              "mean": 0.2243,
+              "std": 0.3884
+            },
+            "drivable_miou": {
+              "mean": 45.2876,
+              "std": 0.0211
+            },
+            "flicker": {
+              "mean": 0.0002,
+              "std": 0.0002
+            }
+          },
+          "rain": {
+            "lane_iou": {
+              "mean": 0.1124,
+              "std": 0.1947
+            },
+            "lane_f1": {
+              "mean": 0.2241,
+              "std": 0.3881
+            },
+            "drivable_miou": {
+              "mean": 45.2879,
+              "std": 0.0206
+            },
+            "flicker": {
+              "mean": 0.0011,
+              "std": 0.0011
+            }
+          },
+          "fog": {
+            "lane_iou": {
+              "mean": 0.1124,
+              "std": 0.1947
+            },
+            "lane_f1": {
+              "mean": 0.2241,
+              "std": 0.3882
+            },
+            "drivable_miou": {
+              "mean": 45.2885,
+              "std": 0.0196
+            },
+            "flicker": {
+              "mean": 0.0002,
+              "std": 0.0001
+            }
+          },
+          "night": {
+            "lane_iou": {
+              "mean": 0.1123,
+              "std": 0.1945
+            },
+            "lane_f1": {
+              "mean": 0.2238,
+              "std": 0.3877
+            },
+            "drivable_miou": {
+              "mean": 45.2879,
+              "std": 0.0206
+            },
+            "flicker": {
+              "mean": 0.0002,
+              "std": 0.0002
+            }
+          },
+          "transition": {
+            "lane_iou": {
+              "mean": 0.1124,
+              "std": 0.1947
+            },
+            "lane_f1": {
+              "mean": 0.2241,
+              "std": 0.3881
+            },
+            "drivable_miou": {
+              "mean": 45.2879,
+              "std": 0.0206
+            },
+            "flicker": {
+              "mean": 0.0043,
+              "std": 0.0038
+            }
+          }
+        },
+        "performance": {
+          "latency_ms_mean": 82.558,
+          "latency_ms_std": 0.0,
+          "peak_memory_mb": 0.0
+        },
+        "per_seed": [
+          {
+            "name": "window_t3",
+            "param_count": 2585813,
+            "window_size": 3,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.2998,
+              "flicker": 0.0004
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0004
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0015
+              }
+            },
+            "performance": {
+              "latency_ms_mean": 82.558,
+              "latency_ms_std": 5.013,
+              "peak_memory_mb": 0.0
+            },
+            "seed": 0
+          },
+          {
+            "name": "window_t3",
+            "param_count": 2585813,
+            "window_size": 3,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.2998,
+              "flicker": 0.0007
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0006
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0028
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 1
+          },
+          {
+            "name": "window_t3",
+            "param_count": 2585813,
+            "window_size": 3,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.3372,
+              "lane_f1": 0.6722,
+              "drivable_miou": 45.2644,
+              "flicker": 0.0024
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.3376,
+                "lane_f1": 0.6728,
+                "drivable_miou": 45.2633,
+                "flicker": 0.0005
+              },
+              "rain": {
+                "lane_iou": 0.3372,
+                "lane_f1": 0.6722,
+                "drivable_miou": 45.2642,
+                "flicker": 0.0024
+              },
+              "fog": {
+                "lane_iou": 0.3373,
+                "lane_f1": 0.6723,
+                "drivable_miou": 45.2659,
+                "flicker": 0.0003
+              },
+              "night": {
+                "lane_iou": 0.3369,
+                "lane_f1": 0.6715,
+                "drivable_miou": 45.2642,
+                "flicker": 0.0004
+              },
+              "transition": {
+                "lane_iou": 0.3372,
+                "lane_f1": 0.6722,
+                "drivable_miou": 45.2642,
+                "flicker": 0.0086
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 2
+          }
+        ]
+      },
+      {
+        "param_count": 2585813,
+        "window_size": 4,
+        "overall": {
+          "lane_iou": {
+            "mean": 0.1315,
+            "std": 0.2278,
+            "values": [
+              0.0,
+              0.0,
+              0.3945
+            ]
+          },
+          "lane_f1": {
+            "mean": 0.262,
+            "std": 0.4538,
+            "values": [
+              0.0,
+              0.0,
+              0.786
+            ]
+          },
+          "drivable_miou": {
+            "mean": 45.2983,
+            "std": 0.0025,
+            "values": [
+              45.2998,
+              45.2998,
+              45.2954
+            ]
+          },
+          "flicker": {
+            "mean": 0.0015,
+            "std": 0.0016,
+            "values": [
+              0.0004,
+              0.0008,
+              0.0034
+            ]
+          }
+        },
+        "per_weather": {
+          "clear": {
+            "lane_iou": {
+              "mean": 0.1316,
+              "std": 0.2279
+            },
+            "lane_f1": {
+              "mean": 0.2621,
+              "std": 0.454
+            },
+            "drivable_miou": {
+              "mean": 45.2983,
+              "std": 0.0025
+            },
+            "flicker": {
+              "mean": 0.0003,
+              "std": 0.0003
+            }
+          },
+          "rain": {
+            "lane_iou": {
+              "mean": 0.1315,
+              "std": 0.2278
+            },
+            "lane_f1": {
+              "mean": 0.262,
+              "std": 0.4539
+            },
+            "drivable_miou": {
+              "mean": 45.2983,
+              "std": 0.0025
+            },
+            "flicker": {
+              "mean": 0.0013,
+              "std": 0.0015
+            }
+          },
+          "fog": {
+            "lane_iou": {
+              "mean": 0.1316,
+              "std": 0.2279
+            },
+            "lane_f1": {
+              "mean": 0.2621,
+              "std": 0.454
+            },
+            "drivable_miou": {
+              "mean": 45.2983,
+              "std": 0.0025
+            },
+            "flicker": {
+              "mean": 0.0002,
+              "std": 0.0002
+            }
+          },
+          "night": {
+            "lane_iou": {
+              "mean": 0.1314,
+              "std": 0.2275
+            },
+            "lane_f1": {
+              "mean": 0.2617,
+              "std": 0.4533
+            },
+            "drivable_miou": {
+              "mean": 45.2983,
+              "std": 0.0025
+            },
+            "flicker": {
+              "mean": 0.0002,
+              "std": 0.0002
+            }
+          },
+          "transition": {
+            "lane_iou": {
+              "mean": 0.1315,
+              "std": 0.2278
+            },
+            "lane_f1": {
+              "mean": 0.262,
+              "std": 0.4539
+            },
+            "drivable_miou": {
+              "mean": 45.2983,
+              "std": 0.0025
+            },
+            "flicker": {
+              "mean": 0.0056,
+              "std": 0.0061
+            }
+          }
+        },
+        "performance": {
+          "latency_ms_mean": 101.322,
+          "latency_ms_std": 0.0,
+          "peak_memory_mb": 0.0
+        },
+        "per_seed": [
+          {
+            "name": "ablation_no_temporal",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.2998,
+              "flicker": 0.0004
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0003
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0012
+              }
+            },
+            "performance": {
+              "latency_ms_mean": 101.322,
+              "latency_ms_std": 10.044,
+              "peak_memory_mb": 0.0
+            },
+            "seed": 0
+          },
+          {
+            "name": "ablation_no_temporal",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.2998,
+              "flicker": 0.0008
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0007
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0031
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 1
+          },
+          {
+            "name": "ablation_no_temporal",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.3945,
+              "lane_f1": 0.786,
+              "drivable_miou": 45.2954,
+              "flicker": 0.0034
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.3947,
+                "lane_f1": 0.7864,
+                "drivable_miou": 45.2954,
+                "flicker": 0.0006
+              },
+              "rain": {
+                "lane_iou": 0.3946,
+                "lane_f1": 0.7861,
+                "drivable_miou": 45.2954,
+                "flicker": 0.003
+              },
+              "fog": {
+                "lane_iou": 0.3947,
+                "lane_f1": 0.7864,
+                "drivable_miou": 45.2954,
+                "flicker": 0.0004
+              },
+              "night": {
+                "lane_iou": 0.3941,
+                "lane_f1": 0.7851,
+                "drivable_miou": 45.2954,
+                "flicker": 0.0005
+              },
+              "transition": {
+                "lane_iou": 0.3946,
+                "lane_f1": 0.7861,
+                "drivable_miou": 45.2954,
+                "flicker": 0.0126
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 2
+          }
+        ]
+      }
+    ],
+    "ablations": [
+      {
+        "param_count": 1698388,
+        "window_size": 4,
+        "overall": {
+          "lane_iou": {
+            "mean": 20.7706,
+            "std": 4.8557,
+            "values": [
+              23.9785,
+              15.1842,
+              23.1492
+            ]
+          },
+          "lane_f1": {
+            "mean": 33.9728,
+            "std": 6.8223,
+            "values": [
+              38.5491,
+              26.1316,
+              37.2377
+            ]
+          },
+          "drivable_miou": {
+            "mean": 77.2402,
+            "std": 1.3836,
+            "values": [
+              78.3551,
+              77.6739,
+              75.6917
+            ]
+          },
+          "flicker": {
+            "mean": 1.3492,
+            "std": 0.1347,
+            "values": [
+              1.4557,
+              1.1978,
+              1.3941
+            ]
+          }
+        },
+        "per_weather": {
+          "clear": {
+            "lane_iou": {
+              "mean": 27.1417,
+              "std": 5.4097
+            },
+            "lane_f1": {
+              "mean": 42.503,
+              "std": 6.7771
+            },
+            "drivable_miou": {
+              "mean": 84.0025,
+              "std": 5.8493
+            },
+            "flicker": {
+              "mean": 0.9066,
+              "std": 0.1085
+            }
+          },
+          "rain": {
+            "lane_iou": {
+              "mean": 22.4992,
+              "std": 5.9687
+            },
+            "lane_f1": {
+              "mean": 36.4675,
+              "std": 8.1935
+            },
+            "drivable_miou": {
+              "mean": 77.332,
+              "std": 4.0443
+            },
+            "flicker": {
+              "mean": 2.2496,
+              "std": 0.2436
+            }
+          },
+          "fog": {
+            "lane_iou": {
+              "mean": 16.7518,
+              "std": 2.2984
+            },
+            "lane_f1": {
+              "mean": 28.6517,
+              "std": 3.4119
+            },
+            "drivable_miou": {
+              "mean": 75.7346,
+              "std": 2.7698
+            },
+            "flicker": {
+              "mean": 0.7813,
+              "std": 0.0967
+            }
+          },
+          "night": {
+            "lane_iou": {
+              "mean": 15.4267,
+              "std": 6.894
+            },
+            "lane_f1": {
+              "mean": 26.3139,
+              "std": 10.4519
+            },
+            "drivable_miou": {
+              "mean": 64.3631,
+              "std": 15.9648
+            },
+            "flicker": {
+              "mean": 0.5076,
+              "std": 0.1974
+            }
+          },
+          "transition": {
+            "lane_iou": {
+              "mean": 22.0339,
+              "std": 4.9547
+            },
+            "lane_f1": {
+              "mean": 35.9279,
+              "std": 6.7688
+            },
+            "drivable_miou": {
+              "mean": 84.7689,
+              "std": 6.9661
+            },
+            "flicker": {
+              "mean": 2.301,
+              "std": 0.2326
+            }
+          }
+        },
+        "performance": {
+          "latency_ms_mean": 67.939,
+          "latency_ms_std": 0.0,
+          "peak_memory_mb": 0.0
+        },
+        "per_seed": [
+          {
+            "name": "ablation_no_convgru",
+            "param_count": 1698388,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 23.9785,
+              "lane_f1": 38.5491,
+              "drivable_miou": 78.3551,
+              "flicker": 1.4557
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 28.0536,
+                "lane_f1": 43.8154,
+                "drivable_miou": 77.9763,
+                "flicker": 1.0018
+              },
+              "rain": {
+                "lane_iou": 25.4973,
+                "lane_f1": 40.6341,
+                "drivable_miou": 80.2095,
+                "flicker": 2.2305
+              },
+              "fog": {
+                "lane_iou": 18.0841,
+                "lane_f1": 30.6292,
+                "drivable_miou": 77.4798,
+                "flicker": 0.8839
+              },
+              "night": {
+                "lane_iou": 22.087,
+                "lane_f1": 36.1824,
+                "drivable_miou": 77.5812,
+                "flicker": 0.7244
+              },
+              "transition": {
+                "lane_iou": 26.1706,
+                "lane_f1": 41.4844,
+                "drivable_miou": 78.5285,
+                "flicker": 2.4379
+              }
+            },
+            "performance": {
+              "latency_ms_mean": 67.939,
+              "latency_ms_std": 5.029,
+              "peak_memory_mb": 0.0
+            },
+            "seed": 0
+          },
+          {
+            "name": "ablation_no_convgru",
+            "param_count": 1698388,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 15.1842,
+              "lane_f1": 26.1316,
+              "drivable_miou": 77.6739,
+              "flicker": 1.1978
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 21.334,
+                "lane_f1": 35.1657,
+                "drivable_miou": 84.3741,
+                "flicker": 0.7884
+              },
+              "rain": {
+                "lane_iou": 15.6257,
+                "lane_f1": 27.0281,
+                "drivable_miou": 79.0787,
+                "flicker": 2.0161
+              },
+              "fog": {
+                "lane_iou": 14.0979,
+                "lane_f1": 24.7119,
+                "drivable_miou": 72.5409,
+                "flicker": 0.6918
+              },
+              "night": {
+                "lane_iou": 8.3206,
+                "lane_f1": 15.3628,
+                "drivable_miou": 68.8823,
+                "flicker": 0.4601
+              },
+              "transition": {
+                "lane_iou": 16.5429,
+                "lane_f1": 28.3894,
+                "drivable_miou": 83.4937,
+                "flicker": 2.0325
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 1
+          },
+          {
+            "name": "ablation_no_convgru",
+            "param_count": 1698388,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 23.1492,
+              "lane_f1": 37.2377,
+              "drivable_miou": 75.6917,
+              "flicker": 1.3941
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 32.0375,
+                "lane_f1": 48.5279,
+                "drivable_miou": 89.6571,
+                "flicker": 0.9295
+              },
+              "rain": {
+                "lane_iou": 26.3745,
+                "lane_f1": 41.7403,
+                "drivable_miou": 72.7079,
+                "flicker": 2.5022
+              },
+              "fog": {
+                "lane_iou": 18.0735,
+                "lane_f1": 30.6139,
+                "drivable_miou": 77.1831,
+                "flicker": 0.7681
+              },
+              "night": {
+                "lane_iou": 15.8725,
+                "lane_f1": 27.3965,
+                "drivable_miou": 46.6259,
+                "flicker": 0.3382
+              },
+              "transition": {
+                "lane_iou": 23.3881,
+                "lane_f1": 37.9099,
+                "drivable_miou": 92.2845,
+                "flicker": 2.4327
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 2
+          }
+        ],
+        "label": "w/o ConvGRU",
+        "slug": "ablation_no_convgru"
+      },
+      {
+        "param_count": 2585813,
+        "window_size": 4,
+        "overall": {
+          "lane_iou": {
+            "mean": 0.1315,
+            "std": 0.2278,
+            "values": [
+              0.0,
+              0.0,
+              0.3945
+            ]
+          },
+          "lane_f1": {
+            "mean": 0.262,
+            "std": 0.4538,
+            "values": [
+              0.0,
+              0.0,
+              0.786
+            ]
+          },
+          "drivable_miou": {
+            "mean": 45.2983,
+            "std": 0.0025,
+            "values": [
+              45.2998,
+              45.2998,
+              45.2954
+            ]
+          },
+          "flicker": {
+            "mean": 0.0015,
+            "std": 0.0016,
+            "values": [
+              0.0004,
+              0.0008,
+              0.0034
+            ]
+          }
+        },
+        "per_weather": {
+          "clear": {
+            "lane_iou": {
+              "mean": 0.1316,
+              "std": 0.2279
+            },
+            "lane_f1": {
+              "mean": 0.2621,
+              "std": 0.454
+            },
+            "drivable_miou": {
+              "mean": 45.2983,
+              "std": 0.0025
+            },
+            "flicker": {
+              "mean": 0.0003,
+              "std": 0.0003
+            }
+          },
+          "rain": {
+            "lane_iou": {
+              "mean": 0.1315,
+              "std": 0.2278
+            },
+            "lane_f1": {
+              "mean": 0.262,
+              "std": 0.4539
+            },
+            "drivable_miou": {
+              "mean": 45.2983,
+              "std": 0.0025
+            },
+            "flicker": {
+              "mean": 0.0013,
+              "std": 0.0015
+            }
+          },
+          "fog": {
+            "lane_iou": {
+              "mean": 0.1316,
+              "std": 0.2279
+            },
+            "lane_f1": {
+              "mean": 0.2621,
+              "std": 0.454
+            },
+            "drivable_miou": {
+              "mean": 45.2983,
+              "std": 0.0025
+            },
+            "flicker": {
+              "mean": 0.0002,
+              "std": 0.0002
+            }
+          },
+          "night": {
+            "lane_iou": {
+              "mean": 0.1314,
+              "std": 0.2275
+            },
+            "lane_f1": {
+              "mean": 0.2617,
+              "std": 0.4533
+            },
+            "drivable_miou": {
+              "mean": 45.2983,
+              "std": 0.0025
+            },
+            "flicker": {
+              "mean": 0.0002,
+              "std": 0.0002
+            }
+          },
+          "transition": {
+            "lane_iou": {
+              "mean": 0.1315,
+              "std": 0.2278
+            },
+            "lane_f1": {
+              "mean": 0.262,
+              "std": 0.4539
+            },
+            "drivable_miou": {
+              "mean": 45.2983,
+              "std": 0.0025
+            },
+            "flicker": {
+              "mean": 0.0056,
+              "std": 0.0061
+            }
+          }
+        },
+        "performance": {
+          "latency_ms_mean": 101.322,
+          "latency_ms_std": 0.0,
+          "peak_memory_mb": 0.0
+        },
+        "per_seed": [
+          {
+            "name": "ablation_no_temporal",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.2998,
+              "flicker": 0.0004
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0003
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0012
+              }
+            },
+            "performance": {
+              "latency_ms_mean": 101.322,
+              "latency_ms_std": 10.044,
+              "peak_memory_mb": 0.0
+            },
+            "seed": 0
+          },
+          {
+            "name": "ablation_no_temporal",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.0,
+              "lane_f1": 0.0,
+              "drivable_miou": 45.2998,
+              "flicker": 0.0008
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "rain": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0007
+              },
+              "fog": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "night": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0001
+              },
+              "transition": {
+                "lane_iou": 0.0,
+                "lane_f1": 0.0,
+                "drivable_miou": 45.2998,
+                "flicker": 0.0031
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 1
+          },
+          {
+            "name": "ablation_no_temporal",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 0.3945,
+              "lane_f1": 0.786,
+              "drivable_miou": 45.2954,
+              "flicker": 0.0034
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 0.3947,
+                "lane_f1": 0.7864,
+                "drivable_miou": 45.2954,
+                "flicker": 0.0006
+              },
+              "rain": {
+                "lane_iou": 0.3946,
+                "lane_f1": 0.7861,
+                "drivable_miou": 45.2954,
+                "flicker": 0.003
+              },
+              "fog": {
+                "lane_iou": 0.3947,
+                "lane_f1": 0.7864,
+                "drivable_miou": 45.2954,
+                "flicker": 0.0004
+              },
+              "night": {
+                "lane_iou": 0.3941,
+                "lane_f1": 0.7851,
+                "drivable_miou": 45.2954,
+                "flicker": 0.0005
+              },
+              "transition": {
+                "lane_iou": 0.3946,
+                "lane_f1": 0.7861,
+                "drivable_miou": 45.2954,
+                "flicker": 0.0126
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 2
+          }
+        ],
+        "label": "w/o Temporal Loss",
+        "slug": "ablation_no_temporal"
+      },
+      {
+        "param_count": 2583508,
+        "window_size": 4,
+        "overall": {
+          "lane_iou": {
+            "mean": 20.3369,
+            "std": 7.2791,
+            "values": [
+              18.2076,
+              14.3599,
+              28.4432
+            ]
+          },
+          "lane_f1": {
+            "mean": 33.2583,
+            "std": 9.7094,
+            "values": [
+              30.7663,
+              25.0377,
+              43.9708
+            ]
+          },
+          "drivable_miou": {
+            "mean": 76.1151,
+            "std": 16.0795,
+            "values": [
+              89.9092,
+              58.455,
+              79.9811
+            ]
+          },
+          "flicker": {
+            "mean": 1.3319,
+            "std": 0.1909,
+            "values": [
+              1.4352,
+              1.1117,
+              1.4489
+            ]
+          }
+        },
+        "per_weather": {
+          "clear": {
+            "lane_iou": {
+              "mean": 24.4485,
+              "std": 10.1411
+            },
+            "lane_f1": {
+              "mean": 38.6077,
+              "std": 12.579
+            },
+            "drivable_miou": {
+              "mean": 81.214,
+              "std": 10.2377
+            },
+            "flicker": {
+              "mean": 0.9474,
+              "std": 0.1006
+            }
+          },
+          "rain": {
+            "lane_iou": {
+              "mean": 22.1234,
+              "std": 10.2797
+            },
+            "lane_f1": {
+              "mean": 35.4746,
+              "std": 13.493
+            },
+            "drivable_miou": {
+              "mean": 74.9378,
+              "std": 15.7255
+            },
+            "flicker": {
+              "mean": 2.0196,
+              "std": 0.2308
+            }
+          },
+          "fog": {
+            "lane_iou": {
+              "mean": 16.8444,
+              "std": 2.5564
+            },
+            "lane_f1": {
+              "mean": 28.7782,
+              "std": 3.7063
+            },
+            "drivable_miou": {
+              "mean": 73.5671,
+              "std": 20.6154
+            },
+            "flicker": {
+              "mean": 0.7907,
+              "std": 0.232
+            }
+          },
+          "night": {
+            "lane_iou": {
+              "mean": 18.2035,
+              "std": 7.7683
+            },
+            "lane_f1": {
+              "mean": 30.3147,
+              "std": 11.0901
+            },
+            "drivable_miou": {
+              "mean": 71.4501,
+              "std": 18.3571
+            },
+            "flicker": {
+              "mean": 0.668,
+              "std": 0.2351
+            }
+          },
+          "transition": {
+            "lane_iou": {
+              "mean": 20.0646,
+              "std": 6.3251
+            },
+            "lane_f1": {
+              "mean": 33.1162,
+              "std": 8.7377
+            },
+            "drivable_miou": {
+              "mean": 79.4066,
+              "std": 16.7159
+            },
+            "flicker": {
+              "mean": 2.2342,
+              "std": 0.1893
+            }
+          }
+        },
+        "performance": {
+          "latency_ms_mean": 102.805,
+          "latency_ms_std": 0.0,
+          "peak_memory_mb": 0.0
+        },
+        "per_seed": [
+          {
+            "name": "ablation_no_attention",
+            "param_count": 2583508,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 18.2076,
+              "lane_f1": 30.7663,
+              "drivable_miou": 89.9092,
+              "flicker": 1.4352
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 19.4165,
+                "lane_f1": 32.519,
+                "drivable_miou": 89.4524,
+                "flicker": 1.0041
+              },
+              "rain": {
+                "lane_iou": 19.6336,
+                "lane_f1": 32.8229,
+                "drivable_miou": 90.9165,
+                "flicker": 2.0996
+              },
+              "fog": {
+                "lane_iou": 14.9305,
+                "lane_f1": 25.9818,
+                "drivable_miou": 90.3569,
+                "flicker": 0.942
+              },
+              "night": {
+                "lane_iou": 17.5978,
+                "lane_f1": 29.9288,
+                "drivable_miou": 88.9728,
+                "flicker": 0.8715
+              },
+              "transition": {
+                "lane_iou": 19.4595,
+                "lane_f1": 32.5792,
+                "drivable_miou": 89.8473,
+                "flicker": 2.259
+              }
+            },
+            "performance": {
+              "latency_ms_mean": 102.805,
+              "latency_ms_std": 5.907,
+              "peak_memory_mb": 0.0
+            },
+            "seed": 0
+          },
+          {
+            "name": "ablation_no_attention",
+            "param_count": 2583508,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 14.3599,
+              "lane_f1": 25.0377,
+              "drivable_miou": 58.455,
+              "flicker": 1.1117
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 17.8075,
+                "lane_f1": 30.2315,
+                "drivable_miou": 69.7526,
+                "flicker": 0.8313
+              },
+              "rain": {
+                "lane_iou": 13.3172,
+                "lane_f1": 23.5043,
+                "drivable_miou": 59.4783,
+                "flicker": 1.7594
+              },
+              "fog": {
+                "lane_iou": 15.8551,
+                "lane_f1": 27.3706,
+                "drivable_miou": 50.5581,
+                "flicker": 0.5236
+              },
+              "night": {
+                "lane_iou": 10.7558,
+                "lane_f1": 19.4226,
+                "drivable_miou": 52.3593,
+                "flicker": 0.4107
+              },
+              "transition": {
+                "lane_iou": 14.0637,
+                "lane_f1": 24.6593,
+                "drivable_miou": 60.1269,
+                "flicker": 2.0337
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 1
+          },
+          {
+            "name": "ablation_no_attention",
+            "param_count": 2583508,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 28.4432,
+              "lane_f1": 43.9708,
+              "drivable_miou": 79.9811,
+              "flicker": 1.4489
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 36.1216,
+                "lane_f1": 53.0725,
+                "drivable_miou": 84.4369,
+                "flicker": 1.0068
+              },
+              "rain": {
+                "lane_iou": 33.4193,
+                "lane_f1": 50.0966,
+                "drivable_miou": 74.4185,
+                "flicker": 2.1997
+              },
+              "fog": {
+                "lane_iou": 19.7476,
+                "lane_f1": 32.9821,
+                "drivable_miou": 79.7863,
+                "flicker": 0.9064
+              },
+              "night": {
+                "lane_iou": 26.2569,
+                "lane_f1": 41.5928,
+                "drivable_miou": 73.0182,
+                "flicker": 0.7217
+              },
+              "transition": {
+                "lane_iou": 26.6705,
+                "lane_f1": 42.11,
+                "drivable_miou": 88.2457,
+                "flicker": 2.4099
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 2
+          }
+        ],
+        "label": "w/o Attention Gate",
+        "slug": "ablation_no_attention"
+      },
+      {
+        "param_count": 2585813,
+        "window_size": 4,
+        "overall": {
+          "lane_iou": {
+            "mean": 22.1001,
+            "std": 6.0587,
+            "values": [
+              28.881,
+              20.2004,
+              17.2189
+            ]
+          },
+          "lane_f1": {
+            "mean": 35.4379,
+            "std": 8.0853,
+            "values": [
+              44.4599,
+              33.0064,
+              28.8473
+            ]
+          },
+          "drivable_miou": {
+            "mean": 76.917,
+            "std": 8.4394,
+            "values": [
+              84.1103,
+              79.0139,
+              67.6268
+            ]
+          },
+          "flicker": {
+            "mean": 1.3134,
+            "std": 0.3441,
+            "values": [
+              1.6986,
+              1.0363,
+              1.2053
+            ]
+          }
+        },
+        "per_weather": {
+          "clear": {
+            "lane_iou": {
+              "mean": 28.3648,
+              "std": 4.4513
+            },
+            "lane_f1": {
+              "mean": 44.0676,
+              "std": 5.4739
+            },
+            "drivable_miou": {
+              "mean": 85.4403,
+              "std": 1.3026
+            },
+            "flicker": {
+              "mean": 0.9399,
+              "std": 0.1564
+            }
+          },
+          "rain": {
+            "lane_iou": {
+              "mean": 25.3519,
+              "std": 6.8855
+            },
+            "lane_f1": {
+              "mean": 40.1353,
+              "std": 8.5712
+            },
+            "drivable_miou": {
+              "mean": 74.6234,
+              "std": 15.61
+            },
+            "flicker": {
+              "mean": 2.0321,
+              "std": 0.7911
+            }
+          },
+          "fog": {
+            "lane_iou": {
+              "mean": 17.6993,
+              "std": 2.0704
+            },
+            "lane_f1": {
+              "mean": 30.0405,
+              "std": 2.9775
+            },
+            "drivable_miou": {
+              "mean": 77.7093,
+              "std": 5.6599
+            },
+            "flicker": {
+              "mean": 0.772,
+              "std": 0.1648
+            }
+          },
+          "night": {
+            "lane_iou": {
+              "mean": 14.192,
+              "std": 12.5964
+            },
+            "lane_f1": {
+              "mean": 23.5016,
+              "std": 18.4304
+            },
+            "drivable_miou": {
+              "mean": 62.7183,
+              "std": 23.2263
+            },
+            "flicker": {
+              "mean": 0.4822,
+              "std": 0.2192
+            }
+          },
+          "transition": {
+            "lane_iou": {
+              "mean": 24.8924,
+              "std": 7.8432
+            },
+            "lane_f1": {
+              "mean": 39.4442,
+              "std": 9.9879
+            },
+            "drivable_miou": {
+              "mean": 84.0937,
+              "std": 0.8357
+            },
+            "flicker": {
+              "mean": 2.3409,
+              "std": 0.5031
+            }
+          }
+        },
+        "performance": {
+          "latency_ms_mean": 123.252,
+          "latency_ms_std": 0.0,
+          "peak_memory_mb": 0.0
+        },
+        "per_seed": [
+          {
+            "name": "ablation_no_consistency",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 28.881,
+              "lane_f1": 44.4599,
+              "drivable_miou": 84.1103,
+              "flicker": 1.6986
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 32.1829,
+                "lane_f1": 48.6945,
+                "drivable_miou": 85.0316,
+                "flicker": 1.0989
+              },
+              "rain": {
+                "lane_iou": 33.1126,
+                "lane_f1": 49.7512,
+                "drivable_miou": 83.7849,
+                "flicker": 2.935
+              },
+              "fog": {
+                "lane_iou": 17.3587,
+                "lane_f1": 29.5823,
+                "drivable_miou": 83.9817,
+                "flicker": 0.8847
+              },
+              "night": {
+                "lane_iou": 28.5803,
+                "lane_f1": 44.4552,
+                "drivable_miou": 82.7057,
+                "flicker": 0.7024
+              },
+              "transition": {
+                "lane_iou": 33.1704,
+                "lane_f1": 49.8164,
+                "drivable_miou": 85.0476,
+                "flicker": 2.8722
+              }
+            },
+            "performance": {
+              "latency_ms_mean": 123.252,
+              "latency_ms_std": 19.365,
+              "peak_memory_mb": 0.0
+            },
+            "seed": 0
+          },
+          {
+            "name": "ablation_no_consistency",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 20.2004,
+              "lane_f1": 33.0064,
+              "drivable_miou": 79.0139,
+              "flicker": 1.0363
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 29.4359,
+                "lane_f1": 45.4834,
+                "drivable_miou": 86.8983,
+                "flicker": 0.7863
+              },
+              "rain": {
+                "lane_iou": 22.9682,
+                "lane_f1": 37.3563,
+                "drivable_miou": 83.486,
+                "flicker": 1.4605
+              },
+              "fog": {
+                "lane_iou": 15.8203,
+                "lane_f1": 27.3187,
+                "drivable_miou": 72.9833,
+                "flicker": 0.5828
+              },
+              "night": {
+                "lane_iou": 8.8424,
+                "lane_f1": 16.2482,
+                "drivable_miou": 68.2113,
+                "flicker": 0.4803
+              },
+              "transition": {
+                "lane_iou": 23.9351,
+                "lane_f1": 38.6252,
+                "drivable_miou": 83.4906,
+                "flicker": 1.8718
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 1
+          },
+          {
+            "name": "ablation_no_consistency",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 17.2189,
+              "lane_f1": 28.8473,
+              "drivable_miou": 67.6268,
+              "flicker": 1.2053
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 23.4757,
+                "lane_f1": 38.0248,
+                "drivable_miou": 84.3911,
+                "flicker": 0.9344
+              },
+              "rain": {
+                "lane_iou": 19.975,
+                "lane_f1": 33.2985,
+                "drivable_miou": 56.5993,
+                "flicker": 1.7008
+              },
+              "fog": {
+                "lane_iou": 19.9189,
+                "lane_f1": 33.2206,
+                "drivable_miou": 76.1629,
+                "flicker": 0.8484
+              },
+              "night": {
+                "lane_iou": 5.1533,
+                "lane_f1": 9.8015,
+                "drivable_miou": 37.2378,
+                "flicker": 0.264
+              },
+              "transition": {
+                "lane_iou": 17.5718,
+                "lane_f1": 29.8911,
+                "drivable_miou": 83.743,
+                "flicker": 2.2787
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 2
+          }
+        ],
+        "label": "w/o Consistency Loss",
+        "slug": "ablation_no_consistency"
+      },
+      {
+        "param_count": 2585813,
+        "window_size": 4,
+        "overall": {
+          "lane_iou": {
+            "mean": 18.2581,
+            "std": 4.264,
+            "values": [
+              22.5898,
+              18.1193,
+              14.0651
+            ]
+          },
+          "lane_f1": {
+            "mean": 30.4601,
+            "std": 6.155,
+            "values": [
+              36.6804,
+              30.3275,
+              24.3725
+            ]
+          },
+          "drivable_miou": {
+            "mean": 75.6148,
+            "std": 8.27,
+            "values": [
+              84.8887,
+              72.9501,
+              69.0056
+            ]
+          },
+          "flicker": {
+            "mean": 1.3621,
+            "std": 0.4133,
+            "values": [
+              1.839,
+              1.1371,
+              1.1101
+            ]
+          }
+        },
+        "per_weather": {
+          "clear": {
+            "lane_iou": {
+              "mean": 24.0524,
+              "std": 4.4685
+            },
+            "lane_f1": {
+              "mean": 38.6355,
+              "std": 5.9278
+            },
+            "drivable_miou": {
+              "mean": 85.5114,
+              "std": 0.3361
+            },
+            "flicker": {
+              "mean": 0.9072,
+              "std": 0.1451
+            }
+          },
+          "rain": {
+            "lane_iou": {
+              "mean": 19.8368,
+              "std": 4.1827
+            },
+            "lane_f1": {
+              "mean": 32.9727,
+              "std": 5.7423
+            },
+            "drivable_miou": {
+              "mean": 75.013,
+              "std": 10.8647
+            },
+            "flicker": {
+              "mean": 2.0202,
+              "std": 0.7359
+            }
+          },
+          "fog": {
+            "lane_iou": {
+              "mean": 15.8101,
+              "std": 1.8218
+            },
+            "lane_f1": {
+              "mean": 27.275,
+              "std": 2.7237
+            },
+            "drivable_miou": {
+              "mean": 72.934,
+              "std": 11.3279
+            },
+            "flicker": {
+              "mean": 0.8889,
+              "std": 0.2934
+            }
+          },
+          "night": {
+            "lane_iou": {
+              "mean": 11.7636,
+              "std": 7.6827
+            },
+            "lane_f1": {
+              "mean": 20.5014,
+              "std": 11.9947
+            },
+            "drivable_miou": {
+              "mean": 60.2559,
+              "std": 22.6014
+            },
+            "flicker": {
+              "mean": 0.4838,
+              "std": 0.3803
+            }
+          },
+          "transition": {
+            "lane_iou": {
+              "mean": 19.8274,
+              "std": 4.7952
+            },
+            "lane_f1": {
+              "mean": 32.9161,
+              "std": 6.6452
+            },
+            "drivable_miou": {
+              "mean": 84.3598,
+              "std": 2.0643
+            },
+            "flicker": {
+              "mean": 2.5101,
+              "std": 0.5474
+            }
+          }
+        },
+        "performance": {
+          "latency_ms_mean": 96.48,
+          "latency_ms_std": 0.0,
+          "peak_memory_mb": 0.0
+        },
+        "per_seed": [
+          {
+            "name": "lumidrive",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 22.5898,
+              "lane_f1": 36.6804,
+              "drivable_miou": 84.8887,
+              "flicker": 1.839
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 27.1662,
+                "lane_f1": 42.7254,
+                "drivable_miou": 85.7832,
+                "flicker": 1.0728
+              },
+              "rain": {
+                "lane_iou": 24.5378,
+                "lane_f1": 39.4061,
+                "drivable_miou": 83.8937,
+                "flicker": 2.8662
+              },
+              "fog": {
+                "lane_iou": 15.9883,
+                "lane_f1": 27.5689,
+                "drivable_miou": 85.3855,
+                "flicker": 1.2267
+              },
+              "night": {
+                "lane_iou": 20.3787,
+                "lane_f1": 33.8577,
+                "drivable_miou": 84.6898,
+                "flicker": 0.923
+              },
+              "transition": {
+                "lane_iou": 24.8781,
+                "lane_f1": 39.8439,
+                "drivable_miou": 84.6915,
+                "flicker": 3.1064
+              }
+            },
+            "performance": {
+              "latency_ms_mean": 96.48,
+              "latency_ms_std": 4.118,
+              "peak_memory_mb": 0.0
+            },
+            "seed": 0
+          },
+          {
+            "name": "lumidrive",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 18.1193,
+              "lane_f1": 30.3275,
+              "drivable_miou": 72.9501,
+              "flicker": 1.1371
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 26.0587,
+                "lane_f1": 41.3437,
+                "drivable_miou": 85.1356,
+                "flicker": 0.8026
+              },
+              "rain": {
+                "lane_iou": 18.4456,
+                "lane_f1": 31.1462,
+                "drivable_miou": 78.2468,
+                "flicker": 1.5287
+              },
+              "fog": {
+                "lane_iou": 17.5363,
+                "lane_f1": 29.8398,
+                "drivable_miou": 63.2382,
+                "flicker": 0.6981
+              },
+              "night": {
+                "lane_iou": 9.2886,
+                "lane_f1": 16.9983,
+                "drivable_miou": 55.98,
+                "flicker": 0.2623
+              },
+              "transition": {
+                "lane_iou": 19.2673,
+                "lane_f1": 32.3095,
+                "drivable_miou": 82.1497,
+                "flicker": 2.3936
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 1
+          },
+          {
+            "name": "lumidrive",
+            "param_count": 2585813,
+            "window_size": 4,
+            "num_test_clips": 3,
+            "num_flicker_clips": 3,
+            "overall": {
+              "lane_iou": 14.0651,
+              "lane_f1": 24.3725,
+              "drivable_miou": 69.0056,
+              "flicker": 1.1101
+            },
+            "per_weather": {
+              "clear": {
+                "lane_iou": 18.9324,
+                "lane_f1": 31.8373,
+                "drivable_miou": 85.6154,
+                "flicker": 0.8461
+              },
+              "rain": {
+                "lane_iou": 16.5269,
+                "lane_f1": 28.3658,
+                "drivable_miou": 62.8985,
+                "flicker": 1.6657
+              },
+              "fog": {
+                "lane_iou": 13.9057,
+                "lane_f1": 24.4162,
+                "drivable_miou": 70.1782,
+                "flicker": 0.7419
+              },
+              "night": {
+                "lane_iou": 5.6235,
+                "lane_f1": 10.6483,
+                "drivable_miou": 40.0979,
+                "flicker": 0.2662
+              },
+              "transition": {
+                "lane_iou": 15.3369,
+                "lane_f1": 26.595,
+                "drivable_miou": 86.2381,
+                "flicker": 2.0304
+              }
+            },
+            "performance": {
+              "latency_ms_mean": null,
+              "latency_ms_std": null,
+              "peak_memory_mb": null
+            },
+            "seed": 2
+          }
+        ],
+        "label": "Full LumiDrive",
+        "slug": "lumidrive"
+      }
+    ]
+  }
+}

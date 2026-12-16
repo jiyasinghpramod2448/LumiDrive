@@ -1,0 +1,3 @@
+Model,Lane IoU (%),Lane F1 (%),Drivable mIoU (%),Flicker,Latency (ms),Peak Mem (MB)
+Baseline (T=1),1.16 ± 2.00,2.23 ± 3.87,45.13 ± 0.36,0.00 ± 0.00,53.27,0.0
+LumiDrive (T=4),18.26 ± 4.26,30.46 ± 6.16,75.61 ± 8.27,1.36 ± 0.41,96.48,0.0
