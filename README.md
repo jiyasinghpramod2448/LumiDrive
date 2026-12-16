@@ -63,6 +63,12 @@ docker compose up --build
 
 The frontend is available at <http://localhost:5173/> and the API docs at <http://localhost:8000/docs>. Stop the services with `Ctrl+C`; use `docker compose down` to remove the containers.
 
+## Deploy to Render
+
+The root `render.yaml` defines a single Docker web service. Push the repository to GitHub, then in the Render Dashboard choose **New + > Blueprint**, select this repository, and apply the Blueprint. Render builds the frontend into the backend image, serves the UI and API from one origin, and checks `/api/health` during deployment.
+
+After deployment, the service URL serves the app and `/docs` serves the API documentation. The Blueprint uses Render's free web-service plan, which can sleep when idle and has an ephemeral filesystem. Uploaded clips and generated training files are not durable there; model checkpoints are also not included in Git.
+
 ## Models and Checkpoints
 
 Model checkpoints are not included in this repository. If `checkpoints/baseline_best.pt` or `checkpoints/lumidrive_best.pt` is missing, the API loads that model architecture with untrained demo weights so the application can still run. Predictions from this fallback are not trained-model results. Checkpoints are ignored by Git; train models locally or provide the checkpoint files separately for trained inference.

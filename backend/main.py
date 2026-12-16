@@ -27,6 +27,7 @@ logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(me
 logger = logging.getLogger(__name__)
 
 RESULTS_DIR = Path("results")
+FRONTEND_DIST = Path("frontend/dist")
 
 app = FastAPI(
     title="LumiDrive API",
@@ -292,4 +293,16 @@ def stream_training() -> StreamingResponse:
             training_manager.unsubscribe(q)
 
     return StreamingResponse(_event_gen(), media_type="text/event-stream")
+
+
+if (FRONTEND_DIST / "index.html").is_file():
+    @app.get("/{path:path}", include_in_schema=False)
+    def serve_frontend(path: str) -> FileResponse:
+        frontend_root = FRONTEND_DIST.resolve()
+        requested_file = (frontend_root / path).resolve()
+        if frontend_root not in requested_file.parents and requested_file != frontend_root:
+            requested_file = frontend_root / "index.html"
+        if not requested_file.is_file():
+            requested_file = frontend_root / "index.html"
+        return FileResponse(requested_file)
 
